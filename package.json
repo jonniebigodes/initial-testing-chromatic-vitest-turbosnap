@@ -9,7 +9,11 @@
     "lint": "oxlint",
     "preview": "vite preview",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "test": "vitest run",
+    "chromatic:tests": "vitest run --project chromatic",
+    "test:ui": "vitest --ui",
+    "chromatic:cli": "chromatic --vitest"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",
