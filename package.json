@@ -13,7 +13,8 @@
     "test": "vitest run",
     "chromatic:tests": "vitest run --project chromatic",
     "test:ui": "vitest --ui",
-    "chromatic:cli": "chromatic --vitest"
+    "chromatic:cli": "chromatic --vitest --project-token=chpt_21189fe2f6ccd2f",
+    "chromatic:turbosnap": "chromatic --vitest --project-token=chpt_21189fe2f6ccd2f --only-changed"
   },
   "dependencies": {
     "@emotion/react": "^11.14.0",

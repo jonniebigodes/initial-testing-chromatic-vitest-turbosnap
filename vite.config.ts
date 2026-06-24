@@ -49,7 +49,7 @@ export default defineConfig({
               enabled: true,
               verbose: true,
             },
-            //turboSnap: true,
+            turboSnap: true,
           }),
         ],
         test: {
@@ -69,13 +69,13 @@ export default defineConfig({
               {
                 browser: "chromium",
               },
-              /*  {
+              {
                 browser: "firefox",
               },
 
               {
                 browser: "webkit",
-              }, */
+              },
             ],
           },
         },
