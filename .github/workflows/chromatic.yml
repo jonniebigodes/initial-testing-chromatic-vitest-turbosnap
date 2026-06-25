@@ -61,7 +61,7 @@ jobs:
         with:
           # ⚠️ Enable Vitest
           vitest: true
-          onlyChanged: true
+          #onlyChanged: true
           exitZeroOnChanges: true
           onlyStoryFiles: "src/components/Toggle/**"
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
