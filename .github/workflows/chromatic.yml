@@ -61,6 +61,6 @@ jobs:
         with:
           # ⚠️ Enable Vitest
           vitest: true
-          onlyChanged: true
+          onlyChanged: "!(testing_branches)"
           exitZeroOnChanges: true
           projectToken: ${{ secrets.CHROMATIC_PROJECT_TOKEN }}
