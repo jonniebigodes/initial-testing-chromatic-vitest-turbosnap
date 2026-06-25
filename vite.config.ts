@@ -49,7 +49,7 @@ export default defineConfig({
               enabled: true,
               verbose: true,
             },
-            turboSnap: true,
+            //turboSnap: true,
           }),
         ],
         test: {
